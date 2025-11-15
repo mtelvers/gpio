@@ -1,0 +1,59 @@
+(executable
+ (name test_led)
+ (modules test_led)
+ (libraries gpio unix))
+
+(executable
+ (name test_button)
+ (modules test_button)
+ (libraries gpio unix))
+
+(executable
+ (name test_pwm)
+ (modules test_pwm)
+ (libraries gpio unix))
+
+(executable
+ (name test_max7219)
+ (modules test_max7219)
+ (libraries max7219 unix))
+
+(executable
+ (name i2c_scan)
+ (modules i2c_scan)
+ (libraries i2c unix))
+
+(executable
+ (name test_eeprom)
+ (modules test_eeprom)
+ (libraries at24c32 unix))
+
+(executable
+ (name test_rtc)
+ (modules test_rtc)
+ (libraries ds3231 unix))
+
+(executable
+ (name clock)
+ (modules clock)
+ (libraries max7219 ds3231 unix))
+
+(executable
+ (name test_epaper)
+ (modules test_epaper)
+ (libraries epd2in13_v4 epaper unix))
+
+(executable
+ (name epaper_graphics)
+ (modules epaper_graphics)
+ (libraries epd2in13_v4 epaper framebuffer font unix))
+
+(executable
+ (name test_lcd2004)
+ (modules test_lcd2004)
+ (libraries lcd2004 unix))
+
+(executable
+ (name seven_seg_clock)
+ (modules seven_seg_clock)
+ (libraries lcd2004 lcd_seven_segment unix))

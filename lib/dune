@@ -1,0 +1,77 @@
+(library
+ (name ioctl)
+ (public_name gpio.ioctl)
+ (modules ioctl)
+ (libraries unix ctypes ctypes.foreign))
+
+(library
+ (name gpio)
+ (public_name gpio.gpio)
+ (modules gpio)
+ (libraries unix ioctl ctypes ctypes.foreign))
+
+(library
+ (name spi)
+ (public_name gpio.spi)
+ (modules spi)
+ (libraries unix ioctl ctypes ctypes.foreign))
+
+(library
+ (name i2c)
+ (public_name gpio.i2c)
+ (modules i2c)
+ (libraries unix ioctl ctypes ctypes.foreign))
+
+(library
+ (name at24c32)
+ (public_name gpio.at24c32)
+ (modules at24c32)
+ (libraries unix i2c))
+
+(library
+ (name ds3231)
+ (public_name gpio.ds3231)
+ (modules ds3231)
+ (libraries unix i2c))
+
+(library
+ (name max7219)
+ (public_name gpio.max7219)
+ (modules max7219)
+ (libraries unix spi))
+
+(library
+ (name epaper)
+ (public_name gpio.epaper)
+ (modules epaper)
+ (libraries unix spi gpio))
+
+(library
+ (name epd2in13_v4)
+ (public_name gpio.epd2in13_v4)
+ (modules epd2in13_v4)
+ (libraries unix epaper))
+
+(library
+ (name framebuffer)
+ (public_name gpio.framebuffer)
+ (modules framebuffer)
+ (libraries unix))
+
+(library
+ (name font)
+ (public_name gpio.font)
+ (modules font)
+ (libraries unix framebuffer))
+
+(library
+ (name lcd2004)
+ (public_name gpio.lcd2004)
+ (modules lcd2004)
+ (libraries unix i2c))
+
+(library
+ (name lcd_seven_segment)
+ (public_name gpio.lcd_seven_segment)
+ (modules lcd_seven_segment)
+ (libraries lcd2004))
